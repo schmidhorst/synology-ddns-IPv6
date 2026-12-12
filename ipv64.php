@@ -117,7 +117,7 @@ $cmd = "ip -6 addr | grep inet6 | grep -v deprecated | awk -F '[ \t]+|/' '{print
 $cmd .= " 2>&1";
 # $msg .= "cmd: $cmd\n";
 $ipv6multi = shell_exec($cmd);
-# msg .= "ipv6multi $ipv6multi"; # if more than one LAN active: multiple adresses
+# msg .= "ipv6multi $ipv6multi"; # if more than one LAN active: multiple addresses
 if ( $ipv6multi == "" ) { # Tethering?
   # Alternative Solution: Get the IPv6 of the disk station from outside:
   # Hint Google https://domains.google.com/checkip is no more working!
